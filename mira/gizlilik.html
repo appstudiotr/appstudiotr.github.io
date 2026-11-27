@@ -15,11 +15,11 @@ th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:to
 <a class="dil" href="privacy.html">English</a>
 <a class="ust" href="index.html"><img src="mira-k.jpg" alt="">Mira</a>
 <h1>Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-<p class="meta">Son güncelleme: 19 Kasım 2026<br>Veri sorumlusu: Dilek Koçakoğlu (bireysel geliştirici), Beytepe Mah. 1668. Sok. Prime Hill Sitesi B Blok No:3 06800 Çankaya/Ankara, <a href="mailto:support2they@gmail.com">support2they@gmail.com</a></p>
+<p class="meta">Son güncelleme: 26 Kasım 2026<br>Veri sorumlusu: Dilek Koçakoğlu (bireysel geliştirici), Beytepe Mah. 1668. Sok. Prime Hill Sitesi B Blok No:3 06800 Çankaya/Ankara, <a href="mailto:support2they@gmail.com">support2they@gmail.com</a></p>
 <h2>Kısaca</h2>
 <ul>
 <li>Mira'da zorunlu hesap ya da üyelik, reklam ve izleme (analitik) yoktur.</li>
-<li>Konuşmaların telefonundan çıkmaz: yapay zeka öğretmen telefonun kendi içinde çalışır (iPhone'da Apple Intelligence, Android'de Gemini Nano).</li>
+<li>Konuşmaların telefonundan çıkmaz: yapay zeka öğretmen telefonun kendi içinde çalışır (iPhone'da Apple Intelligence, Android'de Gemini Nano). Telefonun bunu desteklemiyorsa, yalnız senin onayınla bulut kullanılır (aşağıda "Eski telefonlarda bulut").</li>
 <li>Hesap açmak zorunlu değildir. Giriş yapmazsan senin hakkında hiçbir veri toplamıyor, saklamıyor ve kimseyle paylaşmıyoruz.</li>
 <li>İstersen Apple ya da Google ile giriş yapıp ilerlemeni yedekleyebilirsin (aşağıda "İsteğe bağlı hesap ve yedek").</li>
 </ul>
@@ -41,6 +41,15 @@ th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:to
 <li><b>Silme:</b> Ayarlar &gt; Hesap &gt; "Hesabımı ve yedeğimi sil" ile hesabın ve yedeğin anında, kalıcı olarak silinir. Çıkış yapmak yedeği silmez.</li>
 <li><b>Hukuki dayanak:</b> KVKK m.5/2-c (hizmetin sunulması için gerekli) ve senin isteğin; yedek, AB'deki (Frankfurt) sunucuda tutulur; bu aktarım yalnız senin giriş yapıp yedeklemeyi istemenle olur.</li>
 </ul>
+<h2>Eski telefonlarda bulut (isteğe bağlı, yalnız onayla)</h2>
+<ul>
+<li>Telefonun cihaz içi yapay zekayı desteklemiyorsa Mira önce bir onay kartı gösterir. Kabul etmezsen bulut kullanılmaz.</li>
+<li><b>Ne gider:</b> o anki konuşmanın son birkaç cümlesi (senin söylediklerinin yazısı ve öğretmenin cevapları) ve öğretmen talimatı. Sesin, adın, e-postan, hesabın ve yedeğin gönderilmez.</li>
+<li><b>Nerede işlenir:</b> istek önce Supabase'deki aracı sunucumuza (AB) gider, oradan Groq Inc.'in ABD'deki sunucularına iletilir. Groq cevabı üretir ve geri gönderir.</li>
+<li><b>Saklama:</b> konuşma içeriği bizde saklanmaz. Groq, sözleşmesine göre içeriği yapay zeka eğitiminde kullanmaz ve varsayılan olarak saklamaz (kötüye kullanım denetimi için en çok 30 gün tutabilir). Kötüye kullanımı önlemek için yalnız günlük istek sayısı tutulur (giriş yaptıysan kullanıcı kimliğinle, yapmadıysan IP adresinle); bu sayaç içerik içermez.</li>
+<li><b>Yaş:</b> bulut hizmeti 18 yaş ve üzeri içindir; onay kartında bunu beyan edersin.</li>
+<li><b>Hukuki dayanak:</b> KVKK m.5/1 ve m.9 uyarınca açık rızan (onay kartı). Onayı geri almak için uygulamanın verilerini silmen yeterli; o telefonda bulut bir daha onaysız açılmaz.</li>
+</ul>
 <h2>Geri bildirim ve hata bildirimi (isteğe bağlı)</h2>
 <p>Ayarlardaki "Geri bildirim / Hata bildir" düğmesi <b>senin kendi e-posta uygulamanı</b> hazır bir taslakla açar; e-postayı sen gönderirsin, Mira arka planda hiçbir şey göndermez. Taslakta yalnız şunlar bulunur: yazdığın metin, seçersen bir ekran görüntüsü (küçültülür, fotoğraf üst verileri silinir), uygulama sürümü, telefon modeli, işletim sistemi sürümü, seçili dil ve seviye. Göndermeden önce hepsini görebilir, silebilirsin. Konuşmaların, adın, rehberin ya da konumun eklenmez.</p>
 <p>Gelen e-postalar ve e-posta adresin yalnız sorunu anlamak, düzeltmek ve sana cevap vermek için kullanılır; kimseyle paylaşılmaz, sorun kapandıktan sonra en geç 12 ay içinde silinir. Silinmesini istersen aynı adrese yazman yeterli. (KVKK m.5/2-f: meşru menfaat; e-posta hizmeti Google'dır, sunucuları yurt dışında olabilir.)</p>
@@ -48,7 +57,7 @@ th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:to
 <h2>İzinler</h2>
 <ul>
 <li><b>Mikrofon</b> ve <b>konuşma tanıma:</b> yalnız sen mikrofon düğmesine bastığında ya da "Mira susunca beni dinlesin" açıkken dinler. İzni vermezsen yazarak pratik yapabilirsin.</li>
-<li><b>İnternet:</b> Mira'nın kendisi veri göndermez. Telefonun yapay zeka ve ses modellerini indirmesi işletim sistemi tarafından yapılır.</li>
+<li><b>İnternet:</b> Mira'nın kendisi veri göndermez (yalnız onay verdiysen eski telefonlarda bulut isteği; yukarıda). Telefonun yapay zeka ve ses modellerini indirmesi işletim sistemi tarafından yapılır.</li>
 </ul>
 <h2>Yapay zeka hakkında</h2>
 <ul>
@@ -58,7 +67,7 @@ th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:to
 </ul>
 <h2>KVKK kapsamındaki hakların</h2>
 <p>6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 11. maddesi uyarınca kişisel verilerinin işlenip işlenmediğini öğrenme, bilgi isteme, düzeltme, silme ve itiraz haklarına sahipsin. Giriş yapmadıysan elimizde sana ait bir kayıt bulunmaz; giriş yaptıysan hesabını ve yedeğini uygulamadan kendin silebilir ya da bize yazarak sildirebilirsin; telefondaki veriler uygulamayı silerek ya da Ayarlar &gt; Uygulamalar &gt; Mira &gt; Verileri sil ile tamamen silinir. Sorular için: <a href="mailto:support2they@gmail.com">support2they@gmail.com</a> (uygulamadaki "Geri bildirim" düğmesiyle de yazabilirsin).</p>
-<p>Yurt dışına aktarım: Giriş yapmazsan Mira tarafından yapılmaz. Giriş yaparsan hesap bilgin ve yedeğin AB'deki (Frankfurt) sunucuda saklanır (yukarıda "İsteğe bağlı hesap ve yedek"). Cihazın kendi konuşma tanıma hizmeti cihaz dışında çalışıyorsa Apple/Google'ın kendi politikası geçerlidir.</p>
+<p>Yurt dışına aktarım: Giriş yapmazsan ve bulutu onaylamazsan Mira tarafından yapılmaz. Bulutu onaylarsan konuşma parçaları ABD'deki Groq'a iletilir (yukarıda "Eski telefonlarda bulut"). Giriş yaparsan hesap bilgin ve yedeğin AB'deki (Frankfurt) sunucuda saklanır (yukarıda "İsteğe bağlı hesap ve yedek"). Cihazın kendi konuşma tanıma hizmeti cihaz dışında çalışıyorsa Apple/Google'ın kendi politikası geçerlidir.</p>
 <h2>Değişiklikler</h2>
 <p>Bu metin değişirse uygulama sayfasında ve bu adreste güncellenir: <a href="https://appstudiotr.github.io/mira/gizlilik.html">https://appstudiotr.github.io/mira/gizlilik.html</a></p>
 </main></body></html>
